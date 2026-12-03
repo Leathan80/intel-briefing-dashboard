@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T06:38:45.999Z",
+ "updated": "2026-12-03T06:33:19.717Z",
  "scale": [
   "remote chance",
   "highly unlikely",
@@ -152,7 +152,8 @@
    "country": "Russia",
    "region": "Ukraine/Russia",
    "level": "CRITICAL",
-   "cycle": "2026-11-13"
+   "cycle": "2026-11-13",
+   "supersededBy": "2026-12-03-russia-1"
   },
   "2026-11-13-moldova-1": {
    "id": "2026-11-13-moldova-1",
@@ -644,7 +645,8 @@
    "country": "Azerbaijan",
    "region": "Ukraine/Russia",
    "level": "MODERATE",
-   "cycle": "2026-11-26"
+   "cycle": "2026-11-26",
+   "supersededBy": "2026-12-03-azerbaijan-1"
   },
   "2026-11-26-mali-1": {
    "id": "2026-11-26-mali-1",
@@ -765,6 +767,248 @@
    "region": "Americas",
    "level": "MODERATE",
    "cycle": "2026-11-26"
+  },
+  "2026-12-03-yemen-1": {
+   "id": "2026-12-03-yemen-1",
+   "made": "2026-12-03",
+   "statement": "Houthi forces take control of al-Anad Air Base in Lahij governorate, north of Aden.",
+   "prob": "unlikely",
+   "by": "2027-03-03",
+   "resolution": "Yes if Reuters, AP, AFP or Al Jazeera report that Houthi forces have captured or hold al-Anad Air Base (not just shelled or attacked it), between 2026-12-03 and 2027-03-03.",
+   "country": "Yemen",
+   "region": "Middle East",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-iraq-1": {
+   "id": "2026-12-03-iraq-1",
+   "made": "2026-12-03",
+   "statement": "An armed clash between Iraqi federal forces and Kurdish Peshmerga or KRG security forces kills at least one person.",
+   "prob": "unlikely",
+   "by": "2027-03-03",
+   "resolution": "Yes if Reuters, AP, AFP, Rudaw, Kurdistan24 or Shafaq News report at least one death in an exchange of fire between Iraqi federal forces (army, federal police, border guards) and Peshmerga or KRG security forces, between 2026-12-03 and 2027-03-03.",
+   "country": "Iraq",
+   "region": "Middle East",
+   "level": "HIGH",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-saudi-arabia-1": {
+   "id": "2026-12-03-saudi-arabia-1",
+   "made": "2026-12-03",
+   "statement": "A Houthi missile or drone attack (including interception debris) kills at least one person within the city of Riyadh.",
+   "prob": "realistic possibility",
+   "by": "2027-03-03",
+   "resolution": "Yes if Saudi civil defence, the coalition spokesman, Reuters, AP or Al Jazeera report at least one death in Riyadh city caused by a Houthi missile or drone attack or its interception debris, between 2026-12-03 and 2027-03-03.",
+   "country": "Saudi Arabia",
+   "region": "Middle East",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-tunisia-1": {
+   "id": "2026-12-03-tunisia-1",
+   "made": "2026-12-03",
+   "statement": "At least one person is killed in clashes between protesters and Tunisian security forces.",
+   "prob": "unlikely",
+   "by": "2027-03-03",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera or Amnesty/HRW report at least one death of a protester or bystander caused by Tunisian security forces during a protest or riot, or of a security officer in such clashes, between 2026-12-03 and 2027-03-03.",
+   "country": "Tunisia",
+   "region": "Middle East",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-ukraine-1": {
+   "id": "2026-12-03-ukraine-1",
+   "made": "2026-12-03",
+   "statement": "Armed forces of Poland or another NATO member shoot down a Russian drone or missile while it is over Ukrainian territory (not over NATO territory), with the shoot-down officially acknowledged by that member's government.",
+   "prob": "unlikely",
+   "by": "2027-02-26",
+   "resolution": "Yes if Reuters, AP or Al Jazeera reports that a NATO member's government or armed forces officially confirmed that its aircraft or air-defence units intercepted a Russian drone or missile in Ukrainian airspace by that date. Shoot-downs over the member's own territory, or Ukrainian interceptions using donated equipment, do not count.",
+   "country": "Ukraine",
+   "region": "Ukraine/Russia",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-russia-1": {
+   "id": "2026-12-03-russia-1",
+   "made": "2026-12-03",
+   "statement": "Russia and Ukraine carry out a prisoner exchange in which each side releases at least 500 prisoners of war (in one swap or in stages announced as part of the Abu Dhabi deal).",
+   "prob": "realistic possibility",
+   "by": "2026-12-20",
+   "resolution": "Yes if Reuters, AP or the Kyiv Independent reports that at least 500 POWs per side have been exchanged under the agreement by that date, per official Ukrainian or Russian statements.",
+   "supersedes": "2026-11-13-russia-1",
+   "country": "Russia",
+   "region": "Ukraine/Russia",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-armenia-1": {
+   "id": "2026-12-03-armenia-1",
+   "made": "2026-12-03",
+   "statement": "The Russian and Armenian governments officially announce an agreement, or the start of a formal joint-commission process, to withdraw Russia's 102nd military base from Gyumri.",
+   "prob": "unlikely",
+   "by": "2027-03-03",
+   "resolution": "Yes if the Kremlin, the Russian Defence Ministry or the Armenian government officially states, as reported by Reuters, AP, Azatutyun or Armenpress, that a withdrawal of the base has been agreed or that formal withdrawal talks under the 1995 treaty's termination procedure have begun by that date. Statements that Armenia 'sees no need' for the base, or offers to discuss it, do not count.",
+   "country": "Armenia",
+   "region": "Ukraine/Russia",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-azerbaijan-1": {
+   "id": "2026-12-03-azerbaijan-1",
+   "made": "2026-12-03",
+   "statement": "The Baku Court of Grave Crimes delivers a verdict convicting Popular Front leader Ali Karimli on the charge of attempting to seize power by force.",
+   "prob": "highly likely",
+   "by": "2027-01-31",
+   "resolution": "Yes if Turan, APA, 1news.az, JAMnews, OC Media or RFE/RL reports a guilty verdict and sentence for Ali Karimli in this case by that date. Adjournments or an acquittal do not count.",
+   "supersedes": "2026-11-26-azerbaijan-1",
+   "country": "Azerbaijan",
+   "region": "Ukraine/Russia",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-mali-1": {
+   "id": "2026-12-03-mali-1",
+   "made": "2026-12-03",
+   "statement": "The Malian army and Africa Corps withdraw from the town of Tonka (Timbuktu region), or JNIM takes control of it.",
+   "prob": "unlikely",
+   "by": "2027-02-28",
+   "resolution": "Yes if Reuters, AP, AFP, RFI or ACLED reports, on or before 28 Feb 2027, that Malian state forces have left Tonka or that JNIM controls the town (a JNIM claim alone does not count unless corroborated by one of these sources).",
+   "country": "Mali",
+   "region": "Sahel",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-sudan-1": {
+   "id": "2026-12-03-sudan-1",
+   "made": "2026-12-03",
+   "statement": "Delegations of the Sudanese Armed Forces and the RSF meet in direct or proximity talks under any international mediation (US, Saudi, African Union or other).",
+   "prob": "unlikely",
+   "by": "2027-03-03",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera or Sudan Tribune reports, on or before 3 Mar 2027, that official SAF and RSF delegations took part in the same round of direct or proximity talks (separate bilateral consultations with mediators in different cities do not count).",
+   "country": "Sudan",
+   "region": "Sahel",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-mauritania-1": {
+   "id": "2026-12-03-mauritania-1",
+   "made": "2026-12-03",
+   "statement": "Another single migrant-boat disaster off Mauritania (separate from the one reported on 1–2 Dec 2026) leaves 50 or more people dead or missing.",
+   "prob": "realistic possibility",
+   "by": "2027-02-28",
+   "resolution": "Yes if IOM, UNHCR, Reuters, AP, AFP or the Mauritanian authorities report, on or before 28 Feb 2027, a single boat incident in Mauritanian waters or arriving on the Mauritanian coast after 3 Dec 2026 with at least 50 dead or missing.",
+   "country": "Mauritania",
+   "region": "Sahel",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-nigeria-1": {
+   "id": "2026-12-03-nigeria-1",
+   "made": "2026-12-03",
+   "statement": "A single armed attack in Plateau State kills 20 or more people (civilians, herders or security forces).",
+   "prob": "realistic possibility",
+   "by": "2027-01-31",
+   "resolution": "Yes if Reuters, AP, AFP, Premium Times, Daily Trust or HumAngle reports, on or before 31 Jan 2027, a single attack in Plateau State occurring after 3 Dec 2026 with a reported toll of at least 20 dead (official, police, residents' or community-group tolls count).",
+   "country": "Nigeria",
+   "region": "Sahel",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-myanmar-1": {
+   "id": "2026-12-03-myanmar-1",
+   "made": "2026-12-03",
+   "statement": "The Arakan Army takes control of Kyaukphyu town in Rakhine State, with the junta's garrison withdrawn or defeated.",
+   "prob": "unlikely",
+   "by": "2027-03-05",
+   "resolution": "Yes if, by 2027-03-05, Reuters, AP, The Irrawaddy, DVB or Myanmar Now report that the AA controls Kyaukphyu town (not only villages or islands in the township) and that the regime's forces there have fallen or withdrawn. AA claims alone do not count.",
+   "country": "Myanmar",
+   "region": "Asia-Pacific",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-pakistan-1": {
+   "id": "2026-12-03-pakistan-1",
+   "made": "2026-12-03",
+   "statement": "A single militant attack in Balochistan kills at least ten Pakistani security personnel (army, FC, police, Levies or ANF).",
+   "prob": "realistic possibility",
+   "by": "2027-02-28",
+   "resolution": "Yes if, between 2026-12-04 and 2027-02-28, Reuters, AP, Al Jazeera, Dawn or ISPR report one attack (one location, one day) in Balochistan that killed ten or more Pakistani security personnel, as confirmed by Pakistani officials or ISPR. Militant claims alone and the combined tolls of separate attacks do not count.",
+   "country": "Pakistan",
+   "region": "Asia-Pacific",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-china-1": {
+   "id": "2026-12-03-china-1",
+   "made": "2026-12-03",
+   "statement": "The PLA Eastern Theater Command announces another combat-readiness patrol or exercise over the East China Sea that explicitly cites Japan as the reason.",
+   "prob": "realistic possibility",
+   "by": "2027-02-28",
+   "resolution": "Yes if, between 2026-12-04 and 2027-02-28, the Eastern Theater Command or Xinhua/CCTV announce a new patrol or exercise over or in the East China Sea and explicitly name Japan or Japanese actions as the reason, as reported by Reuters, AP, Kyodo, Jiji or Xinhua. Routine Taiwan-related patrols that do not name Japan do not count.",
+   "country": "China",
+   "region": "Asia-Pacific",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-bangladesh-1": {
+   "id": "2026-12-03-bangladesh-1",
+   "made": "2026-12-03",
+   "statement": "Bangladeshi authorities impose a curfew in Dhaka (city-wide or covering part of the Dhaka Metropolitan area) in connection with political unrest.",
+   "prob": "unlikely",
+   "by": "2027-01-31",
+   "resolution": "Yes if, between 2026-12-04 and 2027-01-31, Reuters, AP, AFP, The Daily Star or Prothom Alo report that the government or the Dhaka Metropolitan Police imposed a curfew on any part of Dhaka city linked to Awami League protests, Hasina's return or reprisals. Section 144 bans on gatherings, BGB or army deployments without a curfew, and curfews outside Dhaka do not count.",
+   "country": "Bangladesh",
+   "region": "Asia-Pacific",
+   "level": "HIGH",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-venezuela-1": {
+   "id": "2026-12-03-venezuela-1",
+   "made": "2026-12-03",
+   "statement": "Foro Penal reports that the number of political prisoners in Venezuela has fallen below 270, down from 319 at the end of November 2026.",
+   "prob": "realistic possibility",
+   "by": "2027-01-31",
+   "resolution": "Yes if a Foro Penal count published (on its website, social media or via EFE, AP, Reuters, Efecto Cocuyo or El Pitazo) by 31 January 2027 puts the number of political prisoners in Venezuela at 269 or fewer.",
+   "country": "Venezuela",
+   "region": "Americas",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-haiti-1": {
+   "id": "2026-12-03-haiti-1",
+   "made": "2026-12-03",
+   "statement": "Haitian authorities announce that National Road 2 (RN2) through Martissant and Carrefour has been reopened to regular civilian traffic between Port-au-Prince and the southern departments.",
+   "prob": "realistic possibility",
+   "by": "2027-03-05",
+   "resolution": "Yes if the Haitian government or PNH announces the reopening of RN2 to civilian traffic through Martissant and Carrefour, and AP, Reuters, AFP, the Haitian Times or Le Nouvelliste report that buses or freight are using the route, by 5 March 2027. A one-off escorted convoy does not count.",
+   "country": "Haiti",
+   "region": "Americas",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-ecuador-1": {
+   "id": "2026-12-03-ecuador-1",
+   "made": "2026-12-03",
+   "statement": "A sitting mayor, prefect, or mayor- or prefect-elect in Ecuador is killed in an armed attack.",
+   "prob": "unlikely",
+   "by": "2027-03-05",
+   "resolution": "Yes if Primicias, El Universo, El Comercio, EFE, AP or Reuters report that an incumbent mayor or prefect, or a person elected mayor or prefect on 29 November 2026, was killed in a deliberate armed attack in Ecuador between 3 December 2026 and 5 March 2027.",
+   "country": "Ecuador",
+   "region": "Americas",
+   "level": "CRITICAL",
+   "cycle": "2026-12-03"
+  },
+  "2026-12-03-bolivia-1": {
+   "id": "2026-12-03-bolivia-1",
+   "made": "2026-12-03",
+   "statement": "The Bolivian government repeals, abrogates or suspends Supreme Decree 5716 (the diesel pricing mechanism tied to international prices).",
+   "prob": "unlikely",
+   "by": "2027-02-15",
+   "resolution": "Yes if a supreme decree or official announcement repealing, abrogating or suspending DS 5716 is reported by EFE, Reuters, AP, El Deber, Los Tiempos or Unitel by 15 February 2027. Amendments to the formula that leave the international-price link in force do not count.",
+   "country": "Bolivia",
+   "region": "Americas",
+   "level": "MODERATE",
+   "cycle": "2026-12-03"
   }
  }
 }
