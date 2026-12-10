@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:33:19.717Z",
+ "updated": "2026-12-10T06:39:54.634Z",
  "scale": [
   "remote chance",
   "highly unlikely",
@@ -1009,6 +1009,126 @@
    "region": "Americas",
    "level": "MODERATE",
    "cycle": "2026-12-03"
+  },
+  "2026-12-10-lebanon-1": {
+   "id": "2026-12-10-lebanon-1",
+   "made": "2026-12-10",
+   "statement": "At least one person is killed by gunfire, explosives or other direct use of force during clashes between Lebanese security forces (army or ISF) and Hezbollah supporters or members.",
+   "prob": "unlikely",
+   "by": "2027-02-28",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera, L'Orient Today or the NNA report at least one death from shooting, explosives or deliberate violence (not traffic accidents) in a confrontation between Lebanese state security forces and Hezbollah supporters or members, between 2026-12-10 and 2027-02-28.",
+   "country": "Lebanon",
+   "region": "Middle East",
+   "level": "CRITICAL",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-iran-1": {
+   "id": "2026-12-10-iran-1",
+   "made": "2026-12-10",
+   "statement": "A crew member of a merchant vessel is killed in an attack on shipping in the Strait of Hormuz, Gulf of Oman or Persian Gulf, as confirmed by UKMTO, JMIC or the vessel's operator.",
+   "prob": "likely",
+   "by": "2027-02-28",
+   "resolution": "Yes if UKMTO, JMIC, the ship's owner or operator, or Reuters/AP citing one of these confirm at least one seafarer killed as a result of a missile, drone, mine or projectile attack on a merchant vessel in those waters between 2026-12-10 and 2027-02-28. Unconfirmed single-source reports do not count.",
+   "country": "Iran",
+   "region": "Middle East",
+   "level": "CRITICAL",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-israel-1": {
+   "id": "2026-12-10-israel-1",
+   "made": "2026-12-10",
+   "statement": "The Israeli government removes Bezalel Smotrich's authority over West Bank civil and settlement affairs, by revoking his post as additional minister in the Defence Ministry or by dismantling or transferring the Settlement Administration.",
+   "prob": "realistic possibility",
+   "by": "2027-03-10",
+   "resolution": "Yes if Times of Israel, Haaretz, Reuters or AP report a formal government or ministerial decision that ends Smotrich's control of West Bank civil and settlement powers (or abolishes or moves the Settlement Administration out of his authority) between 2026-12-10 and 2027-03-10. Statements of intent alone do not count.",
+   "country": "Israel",
+   "region": "Middle East",
+   "level": "HIGH",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-ukraine-1": {
+   "id": "2026-12-10-ukraine-1",
+   "made": "2026-12-10",
+   "statement": "Russian forces take full control of the town of Orikhiv (Zaporizhzhia Oblast).",
+   "prob": "unlikely",
+   "by": "2027-03-10",
+   "resolution": "Yes if DeepState's map or ISW's assessment shows the whole built-up area of Orikhiv under Russian control by that date. Russian MoD or General Staff claims alone, such as Gerasimov's 9 December 2026 claim, do not count.",
+   "country": "Ukraine",
+   "region": "Ukraine/Russia",
+   "level": "CRITICAL",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-armenia-1": {
+   "id": "2026-12-10-armenia-1",
+   "made": "2026-12-10",
+   "statement": "The Supreme Eurasian Economic Council (EAEU heads of state) or the Eurasian Intergovernmental Council formally adopts a decision suspending the application of the EAEU Treaty, or Armenia's participation in the EAEU, in whole or in part.",
+   "prob": "unlikely",
+   "by": "2027-03-10",
+   "resolution": "Yes if Reuters, AP, Azatutyun, Armenpress or TASS reports that an EAEU governing body has adopted a decision suspending Armenia's participation or the treaty's application to Armenia by that date. Reports, drafts, warnings or calls for a referendum do not count.",
+   "country": "Armenia",
+   "region": "Ukraine/Russia",
+   "level": "MODERATE",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-sudan-1": {
+   "id": "2026-12-10-sudan-1",
+   "made": "2026-12-10",
+   "statement": "RSF and/or allied SPLM-N forces take control of Damazin (Ed Damazin), the capital of Blue Nile state.",
+   "prob": "highly unlikely",
+   "by": "2027-03-10",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera, Sudan Tribune or Dabanga reports, on or before 10 Mar 2027, that RSF or SPLM-N forces control Damazin town or that the army's 4th Infantry Division has withdrawn from it (an RSF claim alone does not count unless corroborated by footage or a second independent source).",
+   "country": "Sudan",
+   "region": "Sahel",
+   "level": "CRITICAL",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-north-korea-1": {
+   "id": "2026-12-10-north-korea-1",
+   "made": "2026-12-10",
+   "statement": "North Korea conducts at least one further ballistic missile launch, after the 9 December 2026 SRBM salvo, that South Korea's JCS publicly reports.",
+   "prob": "likely",
+   "by": "2027-02-28",
+   "resolution": "Yes if, between 2026-12-11 and 2027-02-28, the JCS (as reported by Yonhap, Reuters or AP) announces at least one North Korean ballistic missile launch on a date after 9 December 2026. Cruise-missile, artillery or rocket-only launches do not count.",
+   "country": "North Korea",
+   "region": "Asia-Pacific",
+   "level": "HIGH",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-pakistan-1": {
+   "id": "2026-12-10-pakistan-1",
+   "made": "2026-12-10",
+   "statement": "Pakistan carries out a further air or drone strike on Afghan territory, after the 8 December 2026 Zaranj strike.",
+   "prob": "likely",
+   "by": "2027-03-10",
+   "resolution": "Yes if, between 2026-12-11 and 2027-03-10, Reuters, AP or Al Jazeera report a new Pakistani air or drone strike on Afghan territory (a separate operation dated after 8 December 2026), confirmed by Pakistan or reported by the Taliban government. Cross-border artillery or small-arms fire alone does not count.",
+   "country": "Pakistan",
+   "region": "Asia-Pacific",
+   "level": "CRITICAL",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-philippines-1": {
+   "id": "2026-12-10-philippines-1",
+   "made": "2026-12-10",
+   "statement": "China Coast Guard vessels again fire water cannon at a Philippine government vessel (PCG, BFAR or Navy), in a new incident after 5 December 2026.",
+   "prob": "likely",
+   "by": "2027-03-10",
+   "resolution": "Yes if, between 2026-12-11 and 2027-03-10, the PCG, AFP or Philippine NSC report a new CCG water-cannon use against a Philippine government vessel, as carried by Reuters, AP or Philippine national media. The 5 December 2026 incident does not count.",
+   "country": "Philippines",
+   "region": "Asia-Pacific",
+   "level": "HIGH",
+   "cycle": "2026-12-10"
+  },
+  "2026-12-10-ecuador-1": {
+   "id": "2026-12-10-ecuador-1",
+   "made": "2026-12-10",
+   "statement": "President Noboa issues a new executive decree declaring (not merely renewing) a state of exception that includes Guayas province, after the 30-day renewal under Decree 532 expires.",
+   "prob": "likely",
+   "by": "2027-01-31",
+   "resolution": "Yes if Primicias, El Universo, Expreso, Teleamazonas, EFE or Reuters report a new executive decree declaring a state of exception covering at least Guayas, issued between 11 December 2026 and 31 January 2027.",
+   "country": "Ecuador",
+   "region": "Americas",
+   "level": "CRITICAL",
+   "cycle": "2026-12-10"
   }
  }
 }
