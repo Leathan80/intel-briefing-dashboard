@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:39:54.634Z",
+ "updated": "2026-12-17T21:01:11.512Z",
  "scale": [
   "remote chance",
   "highly unlikely",
@@ -1129,6 +1129,114 @@
    "region": "Americas",
    "level": "CRITICAL",
    "cycle": "2026-12-10"
+  },
+  "2026-12-17-iraq-1": {
+   "id": "2026-12-17-iraq-1",
+   "made": "2026-12-17",
+   "statement": "An armed clash between Iraqi state security forces and Kataib Hezbollah kills at least one person.",
+   "prob": "unlikely",
+   "by": "2027-02-28",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera, Shafaq News or Rudaw report at least one death in an exchange of fire or armed attack between Iraqi state forces (army, federal police, interior ministry or Counter-Terrorism Service) and Kataib Hezbollah members, including fighters of the dissolved 45th, 46th and 47th PMF brigades, between 2026-12-17 and 2027-02-28.",
+   "country": "Iraq",
+   "region": "Middle East",
+   "level": "HIGH",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-egypt-1": {
+   "id": "2026-12-17-egypt-1",
+   "made": "2026-12-17",
+   "statement": "A first group of recruits for the new Gaza police force, run under the National Committee for the Administration of Gaza, arrives in Egypt for training.",
+   "prob": "likely",
+   "by": "2027-02-28",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera, The National, Times of Israel or Egyptian state media report that at least one group of recruits for this force has crossed from Gaza into Egypt for training between 2026-12-17 and 2027-02-28. Approvals, protocols or announcements alone do not count.",
+   "country": "Egypt",
+   "region": "Middle East",
+   "level": "MODERATE",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-russia-1": {
+   "id": "2026-12-17-russia-1",
+   "made": "2026-12-17",
+   "statement": "Russia launches at least one ballistic or cruise missile, or at least 20 long-range strike drones in one night, at Ukraine during one of the three announced holiday ceasefires (24–26 December 2026, 31 December 2026–2 January 2027, 6–8 January 2027).",
+   "prob": "realistic possibility",
+   "by": "2027-01-08",
+   "resolution": "Yes if Ukraine's Air Force, as reported by Reuters, AP, Al Jazeera or the Kyiv Independent, reports such a launch within the hours in which one of the three ceasefires was officially in force. Artillery, FPV drones, glide bombs and front-line ground clashes do not count, nor do launches before a truce starts or after it ends.",
+   "country": "Russia",
+   "region": "Ukraine/Russia",
+   "level": "CRITICAL",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-belarus-1": {
+   "id": "2026-12-17-belarus-1",
+   "made": "2026-12-17",
+   "statement": "Belarus releases at least 20 political prisoners in a single group as part of an arrangement with the United States.",
+   "prob": "realistic possibility",
+   "by": "2027-03-17",
+   "resolution": "Yes if Reuters, AP, RFE/RL or Viasna reports that at least 20 people regarded as political prisoners were freed at one time between 17 December 2026 and that date, in a release linked by US or Belarusian officials to talks with Washington. Routine pardons without a US link, and prisoners of war exchanged between Russia and Ukraine, do not count.",
+   "country": "Belarus",
+   "region": "Ukraine/Russia",
+   "level": "MODERATE",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-sudan-1": {
+   "id": "2026-12-17-sudan-1",
+   "made": "2026-12-17",
+   "statement": "RSF ground forces attack an army, police or allied position, or a town or village, inside Sudan's Gedaref state (drone strikes and shelling alone do not count).",
+   "prob": "unlikely",
+   "by": "2027-03-12",
+   "resolution": "Yes if Reuters, AP, AFP, Al Jazeera, Sudan Tribune or Dabanga reports, on or before 12 Mar 2027, a ground attack by RSF fighters in Gedaref state occurring after 17 Dec 2026 (a claim by the Sudanese army or the RSF alone does not count unless corroborated by footage or a second independent source).",
+   "country": "Sudan",
+   "region": "Sahel",
+   "level": "CRITICAL",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-chad-1": {
+   "id": "2026-12-17-chad-1",
+   "made": "2026-12-17",
+   "statement": "A single episode of intercommunal violence (for example farmer–herder or water-point clashes) in Chad kills 20 or more people.",
+   "prob": "realistic possibility",
+   "by": "2027-03-12",
+   "resolution": "Yes if Reuters, AP, AFP, RFI, Tchadinfos or an official Chadian statement reports, on or before 12 Mar 2027, an intercommunal clash in one locality, including reprisals within seven days, that began after 17 Dec 2026 and left at least 20 dead.",
+   "country": "Chad",
+   "region": "Sahel",
+   "level": "HIGH",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-thailand-1": {
+   "id": "2026-12-17-thailand-1",
+   "made": "2026-12-17",
+   "statement": "Cross-border fire between Thai and Cambodian forces kills or injures at least one person.",
+   "prob": "unlikely",
+   "by": "2027-03-17",
+   "resolution": "Yes if, between 2026-12-18 and 2027-03-17, Reuters, AP, AFP, The Nation (Thailand), Bangkok Post or Khmer Times report that the Thai or the Cambodian military or government confirmed gunfire, shelling, rocket fire or an air or drone strike by one country's forces on or across their shared border in which at least one person was killed or injured. Landmine casualties, warning shots without casualties and incidents that involve only smugglers or irregular migrants do not count.",
+   "country": "Thailand",
+   "region": "Asia-Pacific",
+   "level": "MODERATE",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-venezuela-1": {
+   "id": "2026-12-17-venezuela-1",
+   "made": "2026-12-17",
+   "statement": "Venezuela's National Assembly appoints new principal justices to the Supreme Court (TSJ) under the renewal process being negotiated with the opposition delegation.",
+   "prob": "realistic possibility",
+   "by": "2027-01-31",
+   "resolution": "Yes if Reuters, AP, EFE, El Nacional or Efecto Cocuyo report that the National Assembly has voted to appoint, or has sworn in, new principal TSJ justices between 17 December 2026 and 31 January 2027. Publication of a candidate list or completed interviews do not count.",
+   "country": "Venezuela",
+   "region": "Americas",
+   "level": "MODERATE",
+   "cycle": "2026-12-17"
+  },
+  "2026-12-17-cuba-1": {
+   "id": "2026-12-17-cuba-1",
+   "made": "2026-12-17",
+   "statement": "US forces carry out a military strike or ground raid against a target on Cuban-controlled territory.",
+   "prob": "highly unlikely",
+   "by": "2027-03-15",
+   "resolution": "Yes if the US or Cuban government confirms, or Reuters or AP report, a US air, missile, drone or ground attack on a target on Cuban territory outside the Guantanamo Bay naval base between 17 December 2026 and 15 March 2027. Exercises at Guantanamo, sanctions, cyber operations, and the interception or boarding of ships do not count.",
+   "country": "Cuba",
+   "region": "Americas",
+   "level": "HIGH",
+   "cycle": "2026-12-17"
   }
  }
 }
