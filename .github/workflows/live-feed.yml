@@ -18,7 +18,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       # The daily analysis run deploys from the local machine, so the live site
       # always has the newest data.json/history.json. Pull those in first so
